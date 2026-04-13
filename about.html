@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Espace TT - À propos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background: linear-gradient(135deg, #8b5cf6, #4c1d95);
+      color: #f0e9ff;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background-color: rgba(107, 33, 168, 0.85);
+      padding: 20px 40px;
+      text-align: right;
+      border-bottom: 2px solid #7c3aed;
+      backdrop-filter: saturate(180%) blur(20px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #ede9fe;
+      font-weight: 600;
+      font-size: 16px;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+    nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 3px;
+      background: #c4b5fd;
+      transition: width 0.3s ease;
+      border-radius: 2px;
+    }
+    nav a:hover, nav a:focus {
+      color: #a78bfa;
+      outline: none;
+    }
+    nav a:hover::after, nav a:focus::after {
+      width: 100%;
+    }
+    main {
+      flex-grow: 1;
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+      text-align: center;
+      text-shadow: 0 1px 3px rgba(0,0,0,0.3);
+    }
+    p {
+      font-size: 1.2rem;
+      line-height: 1.6;
+      margin-bottom: 25px;
+      text-align: justify;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: rgba(107, 33, 168, 0.6);
+      color: #ede9fe;
+      font-weight: 500;
+      font-size: 14px;
+      user-select: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html" aria-current="page">About us</a>
+  </nav>
+</header>
+
+<main>
+  <h1>À propos de l’espace TT</h1>
+  <p>
+    L’espace TT est une plateforme dédiée à la gestion des assurances groupe, développée pour faciliter le suivi, la saisie et la validation des dépôts de bons de sortie (BS) au sein des équipes de Telecom. Notre objectif est d’optimiser les processus administratifs et de garantir une gestion fluide et transparente des dossiers d’assurance.
+  </p>
+  <p>
+    Telecom est une entreprise innovante spécialisée dans les solutions de télécommunications et services digitaux. En combinant technologie avancée et expertise métier, Telecom vise à offrir des services fiables et performants à ses clients, tout en modernisant ses outils internes via des plateformes telles que l’espace TT.
+  </p>
+  <p>
+    Cette application web permet aux collaborateurs de saisir rapidement les dépôts, suivre leur validation en temps réel, et ainsi améliorer la productivité globale. Nous travaillons constamment à enrichir cet espace avec de nouvelles fonctionnalités pour mieux répondre aux besoins spécifiques de Telecom.
+  </p>
+</main>
+
+<footer>
+  &copy; 2025 Telecom - Tous droits réservés
+</footer>
+
+</body>
+</html>
